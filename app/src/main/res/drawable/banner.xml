@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Dark Background -->
+    <path
+        android:fillColor="#07080A"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:strokeColor="#1E232E"
+        android:strokeWidth="2"
+        android:pathData="M8,8h304v164h-304z" />
+    <!-- Folder Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M136,56h18l8,8h30c2.2,0 4,1.8 4,4v36c0,2.2 -1.8,4 -4,4h-56c-2.2,0 -4,-1.8 -4,-4v-44c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Modern Minimalist Dots -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M148,84h24v4h-24z" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexora Files</string>
+    <string name="storage_internal">Dahili Depolama</string>
+    <string name="storage_usb">USB Bellek</string>
+    <string name="category_all">Tüm Dosyalar</string>
+    <string name="category_apk">Uygulamalar (APK)</string>
+    <string name="category_videos">Videolar</string>
+    <string name="category_music">Müzikler</string>
+    <string name="category_downloads">İndirilenler</string>
+</resources>
